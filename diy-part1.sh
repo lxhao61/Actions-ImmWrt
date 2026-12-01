@@ -12,8 +12,8 @@
 
 # 查看所有标签
 #git tag
-# 切换到标签 v24.10.6
-git checkout v24.10.6
+# 切换到标签 v24.10.7
+git checkout v24.10.7
 
 # Uncomment a feed source
 #sed -i 's/^#\(.*helloworld\)/\1/' feeds.conf.default
